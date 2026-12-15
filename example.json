@@ -1,0 +1,25 @@
+{
+  "requests": [
+    {
+      "tenant": "t1",
+      "key": "k1",
+      "body": {
+        "amount": 10
+      }
+    },
+    {
+      "tenant": "t1",
+      "key": "k1",
+      "body": {
+        "amount": 11
+      }
+    },
+    {
+      "tenant": "t2",
+      "key": "k1",
+      "body": {
+        "amount": 10
+      }
+    }
+  ]
+}
